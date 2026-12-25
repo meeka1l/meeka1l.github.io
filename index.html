@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <base target="_blank">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meekail's Webtoons</title>
@@ -28,7 +29,16 @@
             position: relative;
             z-index: 1;
         }
-
+        .section-header {
+            background-color: #000000;
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 3px solid #ff6b6b;
+            position: relative;
+            z-index: 1;
+        }
         header::before {
             content: '';
             position: absolute;
@@ -214,15 +224,55 @@
             color: white; /* Changed to green */
             margin-left: 0;
         }
-
+        .globalcomix-button {
+            background-color:#cef113 ;
+            color: Grey;
+            margin-left: 0;
+        }
         .webtoon-button:hover {
             background-color: #f0f0f0;
             color: #00D564; /* Changed to green */
         }
 
+        .button-row{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px
+        }
+
+        .horizontal-button {
+            background-color: BLACK;
+            color: WHITE;
+            justify-content:center;
+            align-items: center;
+            padding: 20px;
+            gap: 20px;
+            display: inline-flex;
+            border-radius:12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+
+        .horizontal-button:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .globalcomix-button:hover {
+            background-color: Grey;
+            color: #cef113;
+        }
+
         .webtoon-button img {
             vertical-align: middle;
             margin-right: 8px;
+        }
+
+        html{
+            scroll-behavior:smooth;
         }
 
         footer {
@@ -350,6 +400,8 @@
             padding: 15px;
             border-radius: 10px;
             transition: transform 0.2s;
+            text-decoration: none;
+            cursor: pointer;
         }
 
         .tool-tag:hover {
@@ -379,7 +431,7 @@
             .series-grid {
                 grid-template-columns: 1fr;
             }
-            
+
             header h1 {
                 font-size: 2em;
             }
@@ -388,7 +440,7 @@
             .tools-grid {
                 grid-template-columns: 1fr;
             }
-            
+
             .update-content {
                 flex-direction: column;
                 text-align: center;
@@ -397,7 +449,7 @@
             .tools-content {
                 grid-template-columns: 1fr;
             }
-            
+
         }
 .update-banner {
     background-color: #1a1a1a;
@@ -413,7 +465,7 @@
     letter-spacing: 2px;
 
     /* Neon glow */
-    text-shadow: 
+    text-shadow:
         0 0 2px #ffffff,
         0 0 5px #ffffff,
         0 0 10px #ffffff,
@@ -427,7 +479,7 @@
 /* Flickering neon effect: starts dim, gets brighter */
 @keyframes neonFlicker {
     0% {
-        text-shadow: 
+        text-shadow:
             0 0 1px #ffffff,
             0 0 2px #ffffff,
             0 0 5px #ffffff,
@@ -437,7 +489,7 @@
         opacity: 0.6;
     }
     50% {
-        text-shadow: 
+        text-shadow:
             0 0 3px #ffffff,
             0 0 7px #ffffff,
             0 0 15px #ffffff,
@@ -447,7 +499,7 @@
         opacity: 0.9;
     }
     100% {
-        text-shadow: 
+        text-shadow:
             0 0 5px #ffffff,
             0 0 10px #ffffff,
             0 0 20px #ffffff,
@@ -459,31 +511,35 @@
 }
 
 
-        
+
     </style>
 </head>
 <body>
     <header>
         <h1>MEEKAIL</h1>
-        
+
     </header>
 
     <div class="container">
         <div class="intro-section">
             <h2>About Me</h2>
-            <p>Hi! I'm Meekail, and I create webtoons in the hopes of evoking strong emotion and sharing new perspectives to explore. Thanks for checking out my website!</p>
+            <p>Hi! I'm Meekail, and I'm a [Self-Proclaimed] Game dev and Comic creator, I create comics and games in the hopes of evoking strong emotion and sharing new perspectives to explore. Thanks for checking out my website!</p>
         </div>
 
-        <!-- Add the new sections here -->
+
         <div class="update-banner">
             <div class="update-content">
                 <span class="update-badge">Latest Update</span>
-                <p>New Webtoon Titled 'CHAMBERS' is in the works!</p>
+                <p>I BECOME YOU chapter 2 in the works!</p>
             </div>
         </div>
 
-        
+        <div class="button-row">
+<a href="#comic_section" class="horizontal-button" target="_self">COMIC STUFF </a>
+<a href="#game_section" class="horizontal-button" target="_self">GAME STUFF </a>
+        </div>
 
+<section id="comic_section">
         <div class="series-grid">
             <!-- Series 1 -->
             <div class="series-card">
@@ -507,7 +563,7 @@
                         </div>
                     </div>
                     <div class="button-container">
-                        <a href="series1/index.html" class="read-button">Start Reading</a>
+                        <a href="series1/index.html" class="read-button" target="_self">Start Reading</a>
                         <a href="https://www.webtoons.com/en/canvas/imaginarium/list?title_no=1035356" class="read-button webtoon-button">
                             Read on WEBTOON
                         </a>
@@ -515,8 +571,8 @@
                 </div>
             </div>
 
-            
-         
+
+
             <div class="series-card">
                 <div class="series-banner scifi">
                      <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768226447/thumbnail_qmovu6.jpg" alt="HowToREBEL Banner" style="width: 100%; height: 100%; object-fit: cover;">
@@ -577,8 +633,67 @@
                 </div>
             </div>
 
+            <div class="series-card">
+                <div class="series-banner scifi">
+                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798188759/iibecomeu_icon2_e9ttds.png" alt="HYBRiD : Blood Night Banner" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="series-info">
+                    <h3>I BECOME YOU</h3>
+                    <span class="series-genre">Action</span>
+                    <p class="series-description">
+                    Every time I die, I turn into my Killer.
+                    </p>
+                    <div class="series-stats">
+                        <div class="stat">
+                            <div class="stat-number">1</div>
+                            <div class="stat-label">Episodes</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Ongoing</div>
+                            <div class="stat-label">Status</div>
+                        </div>
+                    </div>
+                    <div class="button-container">
+                        <a href="https://www.webtoons.com/en/canvas/i-become-you/list?title_no=1193327" class="read-button webtoon-button">
+                            Read on WEBTOON
+                        </a>
+                        <a href="https://globalcomix.com/c/i-become-you" class="read-button globalcomix-button">
+                            Read on GLOBALCOMIX
+                        </a>
+                    </div>
+                </div>
+            </div>
 
-            
+            <div class="series-card">
+                <div class="series-banner scifi">
+                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798190255/8b03d8dc-548c-4626-8968-0bb3cbfd01bc1711624838577643270_b3fyaw.jpg" alt="CHAMBERS banner" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="series-info">
+                    <h3>CHAMBERS</h3>
+                    <span class="series-genre">Thriller</span>
+                    <p class="series-description">
+                    A mild mannered detective from north Vandalton is pulled into the grimy waters of the west in pursuit of a child killer.
+                    </p>
+                    <div class="series-stats">
+                        <div class="stat">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Episodes</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Paused</div>
+                            <div class="stat-label">Status</div>
+                        </div>
+                    </div>
+                    <div class="button-container">
+                        <a href="https://www.webtoons.com/en/canvas/chambers/list?title_no=1144968" class="read-button webtoon-button">
+                            Read on WEBTOON
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+<!--
             <div class="series-card">
                 <div class="series-banner romance">S3</div>
                 <div class="series-info">
@@ -598,19 +713,20 @@
                         </div>
                     </div>
                     <div class="button-container">
-                       <!-- <a href="series4/index.html" class="read-button">Start Reading</a> -->
+                        <a href="series4/index.html" class="read-button">Start Reading</a>
                     </div>
                 </div>
+
             </div>
-        
-            
+-->
+
         </div>
         <div class="process-section">
             <h2>Behind the Scenes</h2>
             <div class="process-content">
                 <div class="process-text">
                     <p>I love skipping steps :D<br>
-                    You can check out more of my artworks on <a href="https://meekail00.artstation.com/" target="_blank" rel="noopener noreferrer">my portfolio</a> or <a href="https://www.instagram.com/meekail00/" target="_blank" rel="noopener noreferrer">my Instagram</a>.</p>
+                    You can check out more of my BTS and Artworks on my socials:  <a href="https://meekail00.artstation.com/" target="_blank" rel="noopener noreferrer">ARTSTATION</a> / <a href="https://www.instagram.com/meekail00/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a> / <a href="https://www.youtube.com/@Meekailonyt" target="_blank" rel="noopener noreferrer">YOUTUBE</a>.</p>
                 </div>
                 <div class="process-images">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768226702/sketck_ma1byi.jpg" alt="Sketch Process" class="process-img">
@@ -650,14 +766,14 @@
             </div>
             <div class="tools-box">
                 <div class="tags">
-                    <div class="tool-tag">
+                    <a href="https://www.webtoons.com/en/canvas/hybrid-blood-night/list?title_no=546202" class="tool-tag">
                         <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768226597/hybrid_s8mwnr.png" class="tool-logo">
                         <div class="tool-name">HYBRiD (Artist/Writer) [Webtoon]</div>
-                    </div>
-                    <div class="tool-tag">
+                    </a>
+                    <a href="https://www.webtoons.com/en/canvas/how-to-rebel/list?title_no=553235" class="tool-tag">
                         <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768226447/thumbnail_qmovu6.jpg" class="tool-logo">
                         <div class="tool-name">How To REBEL (Artist/Writer) [Webtoon]</div>
-                    </div>
+                    </a>
                     <div class="tool-tag">
                         <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768226377/ima_ewnihc.png" class="tool-logo">
                         <div class="tool-name">IMAGINARIUM (Artist/Writer) [Webtoon]</div>
@@ -666,19 +782,20 @@
                         <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227071/magapromo_ue7ha9.png" class="tool-logo">
                         <div class="tool-name">Magas Resurgence (Colorist) [Webtoon]</div>
                 </div>
-                <div class="tool-tag">
+                <a href="https://www.webtoons.com/en/canvas/victim-23/list?title_no=1156292" class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227058/vic23_fanartdd_zteski.png" class="tool-logo">
                     <div class="tool-name">Victim 23 (Colorist) [Webtoon]</div>
-                    </div>
+                </a>
 
-                <div class="tool-tag">
+                <a href="https://smacmag.net/v/sma23/homage-to-jon-by-dxme/" class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227064/HTJ_qmrujk.png" class="tool-logo">
                     <div class="tool-name">Homage To Jon (BG Artist) [One-Shot Manga]</div>
-                    </div>
-                    <div class="tool-tag">
+                </a>
+
+                <a href="https://mangaplus-creators.jp/episodes/z42601120800430026604414" class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227062/FNE_mzv1a9.png" class="tool-logo">
                     <div class="tool-name">Forever and Ever (BG Artist/Toner) [One-Shot Manga]</div>
-                    </div>
+                </a>
                     <div class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227054/redaura_wp2xcp.jpg" class="tool-logo">
                     <div class="tool-name">Red Aura (Co-Writer) [Webtoon]</div>
@@ -687,20 +804,60 @@
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227054/mizuchi_p16_k3c2aj.png" class="tool-logo">
                     <div class="tool-name">MIZUCHI (Colorist) [Manga]</div>
                     </div>
-                    <div class="tool-tag">
+                <a href="https://www.webtoons.com/en/canvas/the-whispers-we-see/list?title_no=1033620" class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768227056/twws_jhdvgb.png" class="tool-logo">
                     <div class="tool-name">The Whispers We See (Layout Assistant) [Webtoon]</div>
-                    </div>
-                    <div class="tool-tag">
+                </a>
+                    <a href="https://www.webtoons.com/en/canvas/ass-kickin-rabbits/list?title_no=1114747" class="tool-tag">
                     <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1768230735/AKR_THUMB_1_ny07im.png" class="tool-logo">
                     <div class="tool-name">Ass Kicking Rabbits (Assistant BG Artist) [Webtoon]</div>
+                    </a>
+                    <div class="tool-tag">
+                    <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798195987/Zeo_facue_fr6tfl.png" class="tool-logo">
+                    <div class="tool-name">DEADSHADOW (BG Artist/Toner/Storyboarder) [One-Shot Manga]</div>
                     </div>
-        </div>
-        </div> 
-        </div>
+                    <a href="https://www.webtoons.com/en/canvas/chambers/list?title_no=1144968" class="tool-tag">
+                    <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798190255/8b03d8dc-548c-4626-8968-0bb3cbfd01bc1711624838577643270_b3fyaw.jpg" class="tool-logo">
+                    <div class="tool-name">CHAMBERS (Artist/Writer) [Webtoon]</div>
+                    </a>
+                    <a href="https://www.webtoons.com/en/canvas/i-become-you/list?title_no=1193327" class="tool-tag">
+                    <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798188759/iibecomeu_icon2_e9ttds.png" class="tool-logo">
+                    <div class="tool-name">I BECOME YOU (Artist/Writer) [Webtoon]</div>
+                    </a>
 
-    <footer>
-        <p>&copy;2025 Meekail Hanis.  
+        </div>
+        </div>
+        </div>
+        </section>
+
+        <section id="game_section">
+            <h1 class="section-header">GAMES</h1>
+            <br>
+            <br>
+        <div class="button-row">
+            <a href="#comic_section" class="horizontal-button" target="_self">COMIC STUFF </a>
+        </div>
+            <div class="process-section">
+                <h2>Games I've made</h2>
+                <div class="process-content">
+                    <div class="process-text">
+                        <p>Still working on my first ever game [VIVISECT]. It's a split-screen puzzle/horror game<br>
+                        You can check out some BTS on my socials: <a href="https://www.instagram.com/meekail00/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a> / <a href="https://www.youtube.com/@Meekailonyt" target="_blank" rel="noopener noreferrer">YOUTUBE</a>.</p>
+                        <br>
+                        <p>I'm using the Godot Game Engine.
+                        </p>
+                    </div>
+
+
+                    <div class="process-images">
+                        <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798194698/Screenshot_2026-11-12_144548_h1arrh.png" alt="Snapshots from VIVISECT" class="process-img">
+                        <img src="https://res.cloudinary.com/dxisyzhaa/image/upload/v1798194697/Screenshot_2026-11-23_160646_afjxlc.png" alt="Snapshots from VIVISECT" class="process-img">
+            	        </div>
+                        </div>
+                    </section>
+
+                <footer>
+        <p>&copy;2026 Meekail Hanis.
 All artwork and writing are the property of the creator.<br>
 Please do not reproduce or use my work without permission.<br>
 Contact for permissions or collaborations.
